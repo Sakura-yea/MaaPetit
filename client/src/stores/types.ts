@@ -82,6 +82,7 @@ export const PAGE_VIEWS = [
   'starsea',
   'assist',
   'album',
+  'music',
 ] as const;
 
 export type PageView = (typeof PAGE_VIEWS)[number];
